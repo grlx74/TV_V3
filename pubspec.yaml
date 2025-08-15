@@ -1,0 +1,25 @@
+name: barkod_pwa
+description: Barkod ile iş emri takibi
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: any
+  syncfusion_flutter_xlsio: ^24.2.8
+  audioplayers: ^5.2.1 # En güncel stable sürüm (web desteğiyle)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/ok.mp3
+    - assets/error.mp3
